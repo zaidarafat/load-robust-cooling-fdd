@@ -1,0 +1,82 @@
+===== protocol A-official
+Share of steps in alarm (normal: false alarms; fault: detection); nominal 0.01
+detector        AR-MLP  AR-ridge  IForest  NBM-MLP  NBM-ridge    PCA  history_days
+kind   segment                                                                    
+fault  Dirty1    0.990     0.980    0.980    1.000      1.000  1.000        19.292
+       Dirty2    0.955     0.933    0.682    0.984      1.000  0.825        19.292
+       Leaky1    0.762     0.750    0.763    0.816      0.868  0.854        19.292
+       Leaky2    0.972     0.989    0.829    0.990      1.000  0.907        19.292
+       Leaky4    1.000     1.000    1.000    1.000      1.000  1.000        19.292
+normal Normal1   0.665     0.163    0.633    0.356      0.783  0.552        19.292
+       Normal5   0.801     0.723    0.370    0.685      1.000  0.155        19.292
+       Normal6   0.973     0.988    0.640    0.939      1.000  0.808        19.292
+       Normal7   1.000     1.000    1.000    1.000      1.000  1.000        19.292
+       Normal8   1.000     0.904    0.922    0.918      1.000  0.918        19.292
+       Normal9   1.000     0.991    1.000    0.942      1.000  1.000        19.292
+
+Hours to the first alarm held for one hour
+detector        AR-MLP  AR-ridge  IForest  NBM-MLP  NBM-ridge   PCA
+kind   segment                                                     
+fault  Dirty1      0.0       0.0      0.0      0.0        0.0   0.0
+       Dirty2      0.0       0.0      0.0      0.0        0.0  73.5
+       Leaky1     26.5     144.7     77.5     21.7        7.0  74.5
+       Leaky2      0.0       0.0      0.0      0.0        0.0   0.0
+       Leaky4      0.0       0.0      0.0      0.0        0.0   0.0
+normal Normal1     0.0      35.3     10.8      0.0       15.3  13.2
+       Normal5     0.0       0.0      0.0      0.0        0.0   0.0
+       Normal6     0.0       0.0      0.0      0.0        0.0   0.0
+       Normal7     0.0       0.0      0.0      0.0        0.0   0.0
+       Normal8     0.0       0.3      0.0      0.0        0.0   0.0
+       Normal9     0.0       0.0      0.0      0.0        0.0   0.0
+
+Mean over segments
+kind       fault  normal
+detector                
+AR-MLP     0.936   0.906
+AR-ridge   0.930   0.795
+IForest    0.851   0.761
+NBM-MLP    0.958   0.807
+NBM-ridge  0.974   0.964
+PCA        0.917   0.739
+
+===== protocol B-expanding
+Share of steps in alarm (normal: false alarms; fault: detection); nominal 0.01
+detector        AR-MLP  AR-ridge  IForest  NBM-MLP  NBM-ridge    PCA  history_days
+kind   segment                                                                    
+fault  Dirty1    0.791     0.865    0.470    0.943      1.000  0.916        24.285
+       Dirty2    0.654     0.608    0.556    0.884      0.860  0.825        38.118
+       Leaky1    0.484     0.417    0.246    0.590      0.603  0.674        24.285
+       Leaky2    0.696     0.833    0.312    0.880      0.844  0.784        24.285
+       Leaky4    0.210     0.046    0.284    0.985      0.882  0.838        56.104
+normal Normal1   0.719     0.154    0.722    0.252      0.636  0.834        19.292
+       Normal5   0.081     0.010    0.176    0.073      1.000  0.015        24.285
+       Normal6   0.699     0.666    0.350    0.681      0.998  0.564        38.118
+       Normal7   0.000     0.000    0.000    0.084      0.000  0.000        46.299
+       Normal8   0.002     0.000    0.033    0.878      0.093  0.022        56.104
+       Normal9   0.353     0.007    0.129    0.366      0.074  0.040        69.646
+
+Hours to the first alarm held for one hour
+detector        AR-MLP  AR-ridge  IForest  NBM-MLP  NBM-ridge    PCA
+kind   segment                                                      
+fault  Dirty1      0.0       0.0      0.0      0.0        0.0    0.0
+       Dirty2     49.5      73.2      4.7      1.2        4.5   71.2
+       Leaky1    150.0     210.5    142.0     93.5      143.0  149.0
+       Leaky2      0.0       0.0      0.0      0.0        0.0    0.0
+       Leaky4      0.0       0.0      0.0      0.0        0.0    0.0
+normal Normal1     0.0      35.3     10.8      0.5       17.0   10.5
+       Normal5     0.0       0.2      0.0      0.0        0.0    0.0
+       Normal6     5.7      20.7     18.7      5.2        0.0   41.8
+       Normal7     NaN       NaN      NaN    215.5        NaN    NaN
+       Normal8     NaN       NaN    299.0     10.0      104.8  310.2
+       Normal9     0.5     208.3      0.0      0.0       13.0    9.5
+
+Mean over segments
+kind       fault  normal
+detector                
+AR-MLP     0.567   0.309
+AR-ridge   0.554   0.140
+IForest    0.374   0.235
+NBM-MLP    0.856   0.389
+NBM-ridge  0.838   0.467
+PCA        0.807   0.246
+

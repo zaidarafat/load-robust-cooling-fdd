@@ -1,0 +1,64 @@
+Response model (dt23)
+    channel  tau_min  degree  cv_rmse  sd_resid  dY_at_4.0kW  dY_at_3.0kW  dY_at_2.3kW  old_dY_at_4.0kW  old_dY_at_3.0kW  old_dY_at_2.3kW
+  p_suction       60       2   16.600    15.686      -20.868      -16.798        3.122          -13.984          -35.156          -53.505
+p_discharge        0       2   91.174    86.065       30.833      -49.435     -177.353         -137.100         -473.916         -751.428
+ comp_power       60       2    0.081     0.077        0.040       -0.016       -0.118           -0.007           -0.539           -0.999
+   hgbp_pos       30       2    7.945     7.766       -2.348       23.644       59.753            9.111            1.055           -8.701
+ crac_power        0       2    0.706     0.690        0.105       -1.915       -4.668           -1.148           -2.423           -3.316
+  fan_speed       60       2    1.382     1.341        0.620       -0.315       -1.988           -2.932           -9.988          -15.846
+
+== gain 1.0: mean share of steps in alarm over segments and seeds
+                                  detection (fault)  false alarms (normal)
+protocol    eval train detector                                           
+A-official  E1   T0    AR-MLP                 1.000                  1.000
+                       AR-ridge               1.000                  1.000
+                       IForest                0.999                  0.992
+                       NBM-MLP                1.000                  1.000
+                       NBM-ridge              1.000                  1.000
+                       PCA                    0.999                  1.000
+                 T1    AR-MLP                 0.761                  0.724
+                       AR-ridge               0.794                  0.591
+                       IForest                0.175                  0.144
+                       NBM-MLP                0.792                  0.584
+                       NBM-ridge              0.936                  0.908
+                       PCA                    0.748                  0.755
+B-expanding E1   T0    AR-MLP                 0.531                  0.328
+                       AR-ridge               0.394                  0.256
+                       IForest                0.059                  0.224
+                       NBM-MLP                0.604                  0.436
+                       NBM-ridge              0.674                  0.358
+                       PCA                    0.336                  0.235
+                 T1    AR-MLP                 0.568                  0.186
+                       AR-ridge               0.441                  0.117
+                       IForest                0.120                  0.044
+                       NBM-MLP                0.567                  0.245
+                       NBM-ridge              0.688                  0.258
+                       PCA                    0.466                  0.142
+
+False-alarm rate per normal segment (gain 1, mean over seeds)
+segment                           Normal1  Normal5  Normal6  Normal7  Normal8  Normal9
+protocol    detector  eval train                                                      
+A-official  AR-MLP    E1   T0        1.00     1.00     1.00     1.00     1.00     1.00
+                           T1        0.23     0.43     0.76     0.93     0.99     1.00
+            AR-ridge  E1   T0        1.00     1.00     1.00     1.00     1.00     1.00
+                           T1        0.34     0.33     0.65     0.84     0.52     0.86
+            IForest   E1   T0        1.00     0.99     1.00     1.00     0.99     0.98
+                           T1        0.06     0.10     0.12     0.21     0.15     0.22
+            NBM-MLP   E1   T0        1.00     1.00     1.00     1.00     1.00     1.00
+                           T1        0.55     0.20     0.41     0.98     0.54     0.83
+            NBM-ridge E1   T0        1.00     1.00     1.00     1.00     1.00     1.00
+                           T1        0.56     0.93     1.00     1.00     0.96     1.00
+            PCA       E1   T0        1.00     1.00     1.00     1.00     1.00     1.00
+                           T1        0.47     0.37     0.69     1.00     1.00     1.00
+B-expanding AR-MLP    E1   T0        1.00     0.24     0.57     0.00     0.01     0.15
+                           T1        0.41     0.14     0.39     0.00     0.01     0.17
+            AR-ridge  E1   T0        1.00     0.16     0.37     0.00     0.00     0.01
+                           T1        0.39     0.02     0.28     0.00     0.00     0.01
+            IForest   E1   T0        1.00     0.10     0.12     0.03     0.04     0.05
+                           T1        0.06     0.16     0.02     0.01     0.02     0.00
+            NBM-MLP   E1   T0        1.00     0.76     0.46     0.01     0.14     0.24
+                           T1        0.71     0.15     0.29     0.00     0.14     0.17
+            NBM-ridge E1   T0        1.00     0.48     0.46     0.00     0.03     0.17
+                           T1        0.55     0.57     0.15     0.00     0.10     0.17
+            PCA       E1   T0        1.00     0.09     0.15     0.00     0.08     0.10
+                           T1        0.44     0.09     0.17     0.00     0.06     0.09

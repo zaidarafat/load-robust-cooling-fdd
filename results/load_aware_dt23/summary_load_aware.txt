@@ -1,0 +1,207 @@
+== balance (protocol B, mean over seeds; eval_gain -1 = recorded data)
+cond                  C-T0   C-T1  E0:C-T0     T0     T1
+detector  eval_gain                                     
+AR-MLP    -1.0         NaN    NaN    0.330    NaN    NaN
+           0.5       0.177  0.291      NaN  0.238  0.309
+           1.0       0.199  0.396      NaN  0.212  0.396
+           1.5       0.207  0.343      NaN  0.185  0.338
+AR-ridge  -1.0         NaN    NaN    0.430    NaN    NaN
+           0.5       0.127  0.301      NaN  0.156  0.353
+           1.0       0.128  0.358      NaN  0.133  0.357
+           1.5       0.140  0.173      NaN  0.119  0.202
+IForest   -1.0         NaN    NaN    0.194    NaN    NaN
+           0.5      -0.015  0.110      NaN -0.139  0.033
+           1.0       0.191  0.232      NaN -0.135  0.031
+           1.5      -0.109  0.091      NaN -0.149 -0.013
+NBM-MLP   -1.0         NaN    NaN    0.568    NaN    NaN
+           0.5       0.237  0.289      NaN  0.197  0.301
+           1.0       0.212  0.310      NaN  0.184  0.299
+           1.5       0.183  0.226      NaN  0.169  0.237
+NBM-ridge -1.0         NaN    NaN    0.348    NaN    NaN
+           0.5       0.315  0.385      NaN  0.291  0.443
+           1.0       0.313  0.439      NaN  0.291  0.439
+           1.5       0.330  0.315      NaN  0.286  0.314
+PCA       -1.0         NaN    NaN    0.404    NaN    NaN
+           0.5       0.106  0.254      NaN  0.187  0.249
+           1.0       0.108  0.331      NaN  0.120  0.323
+           1.5       0.083  0.290      NaN  0.075  0.227
+
+== fault (protocol B, mean over seeds; eval_gain -1 = recorded data)
+cond                  C-T0   C-T1  E0:C-T0     T0     T1
+detector  eval_gain                                     
+AR-MLP    -1.0         NaN    NaN    0.714    NaN    NaN
+           0.5       0.580  0.613      NaN  0.626  0.561
+           1.0       0.595  0.661      NaN  0.579  0.602
+           1.5       0.618  0.625      NaN  0.538  0.597
+AR-ridge  -1.0         NaN    NaN    0.548    NaN    NaN
+           0.5       0.352  0.407      NaN  0.419  0.418
+           1.0       0.344  0.433      NaN  0.398  0.452
+           1.5       0.357  0.358      NaN  0.378  0.380
+IForest   -1.0         NaN    NaN    0.312    NaN    NaN
+           0.5       0.149  0.211      NaN  0.107  0.053
+           1.0       0.325  0.308      NaN  0.099  0.079
+           1.5       0.097  0.221      NaN  0.072  0.097
+NBM-MLP   -1.0         NaN    NaN    0.875    NaN    NaN
+           0.5       0.690  0.602      NaN  0.651  0.581
+           1.0       0.672  0.594      NaN  0.614  0.561
+           1.5       0.607  0.537      NaN  0.592  0.521
+NBM-ridge -1.0         NaN    NaN    0.846    NaN    NaN
+           0.5       0.701  0.724      NaN  0.729  0.750
+           1.0       0.765  0.715      NaN  0.683  0.690
+           1.5       0.778  0.679      NaN  0.652  0.676
+PCA       -1.0         NaN    NaN    0.568    NaN    NaN
+           0.5       0.356  0.486      NaN  0.438  0.401
+           1.0       0.352  0.496      NaN  0.377  0.457
+           1.5       0.301  0.461      NaN  0.325  0.417
+
+== normal (protocol B, mean over seeds; eval_gain -1 = recorded data)
+cond                  C-T0   C-T1  E0:C-T0     T0     T1
+detector  eval_gain                                     
+AR-MLP    -1.0         NaN    NaN    0.384    NaN    NaN
+           0.5       0.404  0.321      NaN  0.388  0.252
+           1.0       0.396  0.265      NaN  0.366  0.207
+           1.5       0.410  0.283      NaN  0.354  0.259
+AR-ridge  -1.0         NaN    NaN    0.118    NaN    NaN
+           0.5       0.225  0.106      NaN  0.263  0.065
+           1.0       0.216  0.075      NaN  0.265  0.095
+           1.5       0.217  0.186      NaN  0.259  0.178
+IForest   -1.0         NaN    NaN    0.118    NaN    NaN
+           0.5       0.164  0.101      NaN  0.246  0.020
+           1.0       0.134  0.076      NaN  0.234  0.049
+           1.5       0.205  0.130      NaN  0.220  0.110
+NBM-MLP   -1.0         NaN    NaN    0.307    NaN    NaN
+           0.5       0.453  0.313      NaN  0.454  0.280
+           1.0       0.460  0.284      NaN  0.429  0.262
+           1.5       0.424  0.311      NaN  0.423  0.284
+NBM-ridge -1.0         NaN    NaN    0.498    NaN    NaN
+           0.5       0.387  0.339      NaN  0.438  0.307
+           1.0       0.452  0.276      NaN  0.393  0.251
+           1.5       0.448  0.364      NaN  0.366  0.362
+PCA       -1.0         NaN    NaN    0.164    NaN    NaN
+           0.5       0.249  0.232      NaN  0.251  0.152
+           1.0       0.244  0.165      NaN  0.257  0.133
+           1.5       0.218  0.171      NaN  0.250  0.190
+
+== share of steps in alarm per week since fault start (gain 1, mean over seeds)
+week                       0     1     2     3     4     5
+segment detector  cond                                    
+Dirty1  AR-MLP    C-T0  0.72   NaN   NaN   NaN   NaN   NaN
+                  C-T1  0.86   NaN   NaN   NaN   NaN   NaN
+                  T0    0.63   NaN   NaN   NaN   NaN   NaN
+                  T1    0.79   NaN   NaN   NaN   NaN   NaN
+        AR-ridge  C-T0  0.64   NaN   NaN   NaN   NaN   NaN
+                  C-T1  0.71   NaN   NaN   NaN   NaN   NaN
+                  T0    0.70   NaN   NaN   NaN   NaN   NaN
+                  T1    0.73   NaN   NaN   NaN   NaN   NaN
+        IForest   C-T0  0.35   NaN   NaN   NaN   NaN   NaN
+                  C-T1  0.32   NaN   NaN   NaN   NaN   NaN
+                  T0    0.15   NaN   NaN   NaN   NaN   NaN
+                  T1    0.10   NaN   NaN   NaN   NaN   NaN
+        NBM-MLP   C-T0  0.87   NaN   NaN   NaN   NaN   NaN
+                  C-T1  0.78   NaN   NaN   NaN   NaN   NaN
+                  T0    0.88   NaN   NaN   NaN   NaN   NaN
+                  T1    0.71   NaN   NaN   NaN   NaN   NaN
+        NBM-ridge C-T0  0.99   NaN   NaN   NaN   NaN   NaN
+                  C-T1  0.98   NaN   NaN   NaN   NaN   NaN
+                  T0    0.96   NaN   NaN   NaN   NaN   NaN
+                  T1    0.94   NaN   NaN   NaN   NaN   NaN
+        PCA       C-T0  0.23   NaN   NaN   NaN   NaN   NaN
+                  C-T1  0.72   NaN   NaN   NaN   NaN   NaN
+                  T0    0.27   NaN   NaN   NaN   NaN   NaN
+                  T1    0.58   NaN   NaN   NaN   NaN   NaN
+Dirty2  AR-MLP    C-T0  0.39  0.89  1.00   NaN   NaN   NaN
+                  C-T1  0.22  0.87  1.00   NaN   NaN   NaN
+                  T0    0.58  0.97  1.00   NaN   NaN   NaN
+                  T1    0.37  0.92  1.00   NaN   NaN   NaN
+        AR-ridge  C-T0  0.08  0.41  1.00   NaN   NaN   NaN
+                  C-T1  0.03  0.41  1.00   NaN   NaN   NaN
+                  T0    0.24  0.54  1.00   NaN   NaN   NaN
+                  T1    0.22  0.56  1.00   NaN   NaN   NaN
+        IForest   C-T0  0.10  0.43  0.92   NaN   NaN   NaN
+                  C-T1  0.02  0.23  0.94   NaN   NaN   NaN
+                  T0    0.11  0.18  0.37   NaN   NaN   NaN
+                  T1    0.03  0.07  0.29   NaN   NaN   NaN
+        NBM-MLP   C-T0  0.38  1.00  1.00   NaN   NaN   NaN
+                  C-T1  0.30  1.00  1.00   NaN   NaN   NaN
+                  T0    0.38  0.98  1.00   NaN   NaN   NaN
+                  T1    0.33  1.00  1.00   NaN   NaN   NaN
+        NBM-ridge C-T0  0.59  1.00  1.00   NaN   NaN   NaN
+                  C-T1  0.65  0.97  1.00   NaN   NaN   NaN
+                  T0    0.63  1.00  1.00   NaN   NaN   NaN
+                  T1    0.66  0.94  1.00   NaN   NaN   NaN
+        PCA       C-T0  0.24  0.70  1.00   NaN   NaN   NaN
+                  C-T1  0.13  0.82  1.00   NaN   NaN   NaN
+                  T0    0.21  0.33  1.00   NaN   NaN   NaN
+                  T1    0.17  0.41  1.00   NaN   NaN   NaN
+Leaky1  AR-MLP    C-T0  0.13  0.33  0.34  1.00   NaN   NaN
+                  C-T1  0.02  0.05  0.38  1.00   NaN   NaN
+                  T0    0.18  0.32  0.27  0.99   NaN   NaN
+                  T1    0.02  0.06  0.13  1.00   NaN   NaN
+        AR-ridge  C-T0  0.01  0.00  0.10  1.00   NaN   NaN
+                  C-T1  0.00  0.00  0.20  1.00   NaN   NaN
+                  T0    0.09  0.13  0.20  0.99   NaN   NaN
+                  T1    0.00  0.00  0.22  1.00   NaN   NaN
+        IForest   C-T0  0.04  0.11  0.02  0.88   NaN   NaN
+                  C-T1  0.02  0.08  0.03  0.98   NaN   NaN
+                  T0    0.06  0.10  0.06  0.13   NaN   NaN
+                  T1    0.01  0.04  0.01  0.21   NaN   NaN
+        NBM-MLP   C-T0  0.15  0.25  0.36  1.00   NaN   NaN
+                  C-T1  0.04  0.10  0.29  1.00   NaN   NaN
+                  T0    0.24  0.27  0.37  1.00   NaN   NaN
+                  T1    0.02  0.03  0.26  1.00   NaN   NaN
+        NBM-ridge C-T0  0.18  0.40  0.87  1.00   NaN   NaN
+                  C-T1  0.07  0.19  0.68  1.00   NaN   NaN
+                  T0    0.14  0.28  0.77  1.00   NaN   NaN
+                  T1    0.07  0.19  0.63  1.00   NaN   NaN
+        PCA       C-T0  0.03  0.04  0.16  0.59   NaN   NaN
+                  C-T1  0.00  0.02  0.40  1.00   NaN   NaN
+                  T0    0.06  0.09  0.12  0.87   NaN   NaN
+                  T1    0.00  0.01  0.12  1.00   NaN   NaN
+Leaky2  AR-MLP    C-T0  0.49  0.42  0.39  0.95  1.00  1.00
+                  C-T1  0.55  0.59  0.66  1.00  1.00  1.00
+                  T0    0.25  0.12  0.16  0.61  1.00  1.00
+                  T1    0.35  0.30  0.23  0.93  1.00  1.00
+        AR-ridge  C-T0  0.15  0.02  0.03  0.37  0.75  1.00
+                  C-T1  0.60  0.59  0.37  0.88  1.00  1.00
+                  T0    0.22  0.11  0.09  0.32  0.72  1.00
+                  T1    0.52  0.47  0.33  0.87  1.00  1.00
+        IForest   C-T0  0.09  0.10  0.05  0.68  0.85  0.56
+                  C-T1  0.04  0.04  0.02  0.69  1.00  0.96
+                  T0    0.00  0.00  0.00  0.00  0.03  0.09
+                  T1    0.03  0.03  0.01  0.20  0.14  0.10
+        NBM-MLP   C-T0  0.43  0.38  0.42  0.78  0.99  1.00
+                  C-T1  0.42  0.36  0.30  0.77  1.00  1.00
+                  T0    0.21  0.15  0.21  0.58  0.95  1.00
+                  T1    0.16  0.17  0.15  0.75  0.99  1.00
+        NBM-ridge C-T0  0.94  0.96  0.97  0.99  1.00  1.00
+                  C-T1  0.68  0.74  0.43  0.95  1.00  1.00
+                  T0    0.64  0.63  0.49  0.93  1.00  1.00
+                  T1    0.58  0.56  0.35  0.85  1.00  1.00
+        PCA       C-T0  0.10  0.07  0.11  0.26  0.45  0.97
+                  C-T1  0.02  0.01  0.07  0.68  1.00  1.00
+                  T0    0.05  0.04  0.03  0.19  0.72  1.00
+                  T1    0.07  0.07  0.07  0.76  1.00  1.00
+Leaky4  AR-MLP    C-T0  0.61  0.22  0.38   NaN   NaN   NaN
+                  C-T1  0.80  0.51  0.69   NaN   NaN   NaN
+                  T0    0.52  0.40  0.60   NaN   NaN   NaN
+                  T1    0.64  0.49  0.61   NaN   NaN   NaN
+        AR-ridge  C-T0  0.11  0.00  0.04   NaN   NaN   NaN
+                  C-T1  0.12  0.00  0.04   NaN   NaN   NaN
+                  T0    0.08  0.00  0.04   NaN   NaN   NaN
+                  T1    0.08  0.00  0.03   NaN   NaN   NaN
+        IForest   C-T0  0.23  0.25  0.26   NaN   NaN   NaN
+                  C-T1  0.20  0.22  0.25   NaN   NaN   NaN
+                  T0    0.09  0.06  0.05   NaN   NaN   NaN
+                  T1    0.08  0.06  0.05   NaN   NaN   NaN
+        NBM-MLP   C-T0  0.54  0.57  0.86   NaN   NaN   NaN
+                  C-T1  0.33  0.41  0.76   NaN   NaN   NaN
+                  T0    0.37  0.41  0.67   NaN   NaN   NaN
+                  T1    0.25  0.48  0.87   NaN   NaN   NaN
+        NBM-ridge C-T0  0.49  0.25  0.52   NaN   NaN   NaN
+                  C-T1  0.57  0.31  0.55   NaN   NaN   NaN
+                  T0    0.18  0.22  0.49   NaN   NaN   NaN
+                  T1    0.47  0.35  0.67   NaN   NaN   NaN
+        PCA       C-T0  0.71  0.31  0.30   NaN   NaN   NaN
+                  C-T1  0.68  0.24  0.21   NaN   NaN   NaN
+                  T0    0.68  0.56  0.58   NaN   NaN   NaN
+                  T1    0.66  0.45  0.45   NaN   NaN   NaN

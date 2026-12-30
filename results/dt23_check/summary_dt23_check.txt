@@ -1,0 +1,29 @@
+time shift of DT23: -15 min; overlapping steps: 6702
+
+unit conversion; check on the overlap (mean S12, mean converted DT23, r):
+  p_suction      1042.660   1042.319  r=0.731
+  p_discharge    2528.082   2525.758  r=0.565
+  comp_power        2.298      2.282  r=0.194
+  hgbp_pos         33.982     34.059  r=0.825
+  crac_power        6.101      6.098  r=0.816
+  fan_speed        33.518     33.533  r=0.394
+  pdu_power         5.030      5.038  r=0.297
+  t_outdoor         7.051      7.006  r=0.995
+
+L1: P_mean 3.16 kW vs nominal 5.06 kW (2281 nominal steps)
+  channel                 observed [95% CI]  predicted  ratio  obs/sd
+  p_suction      -29.976 [ -32.379,  -27.573]    -33.287   0.90   -3.58
+  p_discharge      3.416 [   1.565,    5.267]   -410.585  -0.01    0.22
+  comp_power       0.055 [   0.045,    0.065]     -0.359  -0.15    2.91
+  hgbp_pos        14.405 [  11.652,   17.158]      7.237   1.99    1.71
+  crac_power      -1.361 [  -1.606,   -1.117]     -2.420   0.56   -1.77
+  fan_speed       -0.608 [  -0.813,   -0.402]     -8.686   0.07   -0.45
+
+L2: P_mean 2.53 kW vs nominal 4.96 kW (1755 nominal steps)
+  channel                 observed [95% CI]  predicted  ratio  obs/sd
+  p_suction       -0.431 [ -20.174,   19.311]    -47.987   0.01   -0.01
+  p_discharge   -120.829 [-238.209,   -3.449]   -661.565   0.18   -0.64
+  comp_power      -0.075 [  -0.177,    0.027]     -0.829   0.09   -0.32
+  hgbp_pos        43.209 [  41.652,   44.766]     -4.056 -10.65    9.11
+  crac_power      -3.000 [  -3.183,   -2.817]     -3.102   0.97   -4.60
+  fan_speed        0.246 [   0.197,    0.296]    -13.950  -0.02    1.50

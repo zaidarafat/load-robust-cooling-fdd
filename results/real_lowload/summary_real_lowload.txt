@@ -1,0 +1,49 @@
+False-alarm rate on real reduced-load periods (DT23-L1 3.2 kW, DT23-L2 2.5 kW), the control DT23-C and
+S12 Normal7 (same period as DT23-C), protocol B, mean over seeds
+cond                  T0  T1-dt23  T1-held-out  T1-s12
+detector  segment                                     
+AR-MLP    DT23-C   0.000    0.000        0.001   0.005
+          DT23-L1  1.000    0.140        0.917   1.000
+          DT23-L2  0.262    0.165        0.428   0.660
+          Normal7  0.000    0.000        0.000   0.000
+AR-ridge  DT23-C   0.005    0.005        0.004   0.006
+          DT23-L1  1.000    0.002        0.991   1.000
+          DT23-L2  0.235    0.215        0.183   0.256
+          Normal7  0.000    0.000        0.000   0.000
+IForest   DT23-C   0.000    0.000        0.000   0.000
+          DT23-L1  1.000    0.000        0.077   0.000
+          DT23-L2  0.661    0.093        0.145   0.244
+          Normal7  0.000    0.000        0.000   0.000
+NBM-MLP   DT23-C   0.087    0.012        0.000   0.025
+          DT23-L1  1.000    0.261        0.997   1.000
+          DT23-L2  1.000    0.300        0.988   1.000
+          Normal7  0.084    0.011        0.000   0.023
+NBM-ridge DT23-C   0.000    0.000        0.000   0.083
+          DT23-L1  1.000    0.991        1.000   1.000
+          DT23-L2  1.000    0.206        1.000   1.000
+          Normal7  0.000    0.000        0.000   0.078
+PCA       DT23-C   0.000    0.000        0.000   0.030
+          DT23-L1  1.000    0.212        0.809   1.000
+          DT23-L2  1.000    0.185        0.194   1.000
+          Normal7  0.000    0.000        0.000   0.029
+
+history (days):
+segment
+DT23-C     46.3
+DT23-L1    24.3
+DT23-L2    46.3
+Normal7    46.3
+
+held-out response models (dY at 4.0 / 3.0 / 2.3 kW vs 4.9 kW):
+  xL1 p_suction      -16.477   -13.117     2.807
+  xL1 p_discharge     20.512   -58.822  -178.318
+  xL1 comp_power      -0.006    -0.052    -0.109
+  xL1 hgbp_pos        -6.914    20.561    61.813
+  xL1 crac_power       0.580    -1.558    -4.797
+  xL1 fan_speed        2.334     0.993    -2.408
+  xL2 p_suction      -20.176   -23.153   -13.062
+  xL2 p_discharge     23.214   -29.920  -116.548
+  xL2 comp_power       0.022     0.046     0.063
+  xL2 hgbp_pos        -4.795    28.742    76.560
+  xL2 crac_power       0.381    -2.579    -6.770
+  xL2 fan_speed        1.362    -2.583    -8.764
